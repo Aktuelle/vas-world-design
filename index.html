@@ -1,35 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="VAS World Design - A creative team based in Lomé, Togo, specializing in graphic design and web development.">
+    <meta name="description"
+        content="VAS World Design - A creative team based in Lomé, Togo, specializing in graphic design and web development.">
     <title>VAS World Design | Design it. Code it. Own it.</title>
-    
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vasworld.design/">
+    <meta property="og:title" content="VAS World Design | Design it. Code it. Own it.">
+    <meta property="og:description"
+        content="VAS World Design - A creative team based in Lomé, Togo, specializing in graphic design and web development.">
+    <meta property="og:image" content="assets/images/portfolio/portfolio-7.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://vasworld.design/">
+    <meta property="twitter:title" content="VAS World Design | Design it. Code it. Own it.">
+    <meta property="twitter:description"
+        content="VAS World Design - A creative team based in Lomé, Togo, specializing in graphic design and web development.">
+    <meta property="twitter:image" content="assets/images/portfolio/portfolio-7.png">
+
     <!-- Favicon -->
     <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
-    
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Nunito:wght@300;400;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
     <!-- Custom CSS -->
     <link rel="stylesheet" href="assets/css/styles.css">
 </head>
+
 <body>
     <!-- Header & Navigation -->
     <header id="header" class="header">
         <div class="container">
             <nav class="navbar">
                 <div class="logo">
-                    <a href="#"><img src="assets/images/logo.png" alt="VAS World Design Logo"></a>
+                    <a href="#hero"><picture>
+                        <source srcset="assets/images/logo.webp" type="image/webp">
+                        <img src="assets/images/logo.png" alt="VAS World Design Logo">
+                    </picture></a>
                 </div>
                 <ul class="nav-menu">
-                    <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
                     <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
                     <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
                     <li class="nav-item"><a href="#work" class="nav-link">Work</a></li>
@@ -38,6 +65,9 @@
                     <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
                     <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
                 </ul>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-sun"></i>
+                </button>
                 <div class="hamburger">
                     <span class="bar"></span>
                     <span class="bar"></span>
@@ -48,15 +78,22 @@
     </header>
 
     <!-- Hero Section -->
+    <!-- Hero Section -->
     <section id="hero" class="hero">
         <div class="container">
             <div class="hero-content">
-                <h1 class="headline">Design it. Code it. Own it.</h1>
-                <p class="subtext">
-                    We are VAS World Design, a creative team based in Lomé, Togo. We bring ideas to life through cutting-edge design and powerful websites. From striking logos to seamless digital platforms, we blend visuals and code to help your brand stand out.
+                <span class="text-gradient"
+                    style="font-weight: 700; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 1rem; display: block;"
+                    data-aos="fade-down">Welcome to the future</span>
+                <h1 class="headline" data-aos="fade-up" data-aos-delay="100">Design it. Code it. Own it.</h1>
+                <p class="subtext" data-aos="fade-up" data-aos-delay="200">
+                    We are VAS World Design, a creative team based in Lomé, Togo. We bring ideas to life through
+                    cutting-edge design and powerful websites. From striking logos to seamless digital platforms, we
+                    blend visuals and code to help your brand stand out.
                 </p>
-                <div class="cta-buttons">
-                    <a href="#portfolio" class="btn btn-primary">See Our Work</a>
+                <div class="cta-buttons" data-aos="fade-up" data-aos-delay="300">
+                    <a href="#portfolio" class="btn btn-primary"><i class="fas fa-eye" style="margin-right: 8px;"></i>
+                        See Our Work</a>
                     <a href="#contact" class="btn btn-secondary">Request a Quote</a>
                 </div>
             </div>
@@ -72,10 +109,13 @@
             <div class="about-content">
                 <div class="about-text">
                     <p>
-                        VAS World Design is a collective of graphic designers and web developers passionate about shaping African design for a global stage. Based in Lomé, we merge creativity with code to build brands that move people and platforms that perform.
+                        VAS World Design is a collective of graphic designers and web developers passionate about
+                        shaping African design for a global stage. Based in Lomé, we merge creativity with code to build
+                        brands that move people and platforms that perform.
                     </p>
                     <p>
-                        We work with startups, creators, and businesses that want clean, bold, and meaningful digital identities.
+                        We work with startups, creators, and businesses that want clean, bold, and meaningful digital
+                        identities.
                     </p>
                 </div>
                 <div class="about-culture">
@@ -148,43 +188,9 @@
                 <h2 class="section-title">Featured Work</h2>
                 <p>Explore our creative outputs across different mediums and industries</p>
             </div>
-            <div class="work-grid">
-                <div class="work-item">
-                    <div class="work-image">
-                        <img src="assets/images/portfolio images/barber poster portfolio-1.png" alt="Barber Shop Poster Design">
-                        <div class="work-overlay">
-                            <h3>Barber Shop Branding</h3>
-                            <p>Poster design and brand identity</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="work-item">
-                    <div class="work-image">
-                        <img src="assets/images/portfolio images/cover album - game over -  portfolio-2.png" alt="Album Cover Design">
-                        <div class="work-overlay">
-                            <h3>Album Cover Design</h3>
-                            <p>Music album artwork and packaging</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="work-item">
-                    <div class="work-image">
-                        <img src="assets/images/portfolio images/HBD 1 - portfolio-3.png" alt="Birthday Design">
-                        <div class="work-overlay">
-                            <h3>Birthday Celebration Design</h3>
-                            <p>Custom birthday graphics and layouts</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="work-item">
-                    <div class="work-image">
-                        <img src="assets/images/portfolio images/makeup poster - portfolio-5.png" alt="Makeup Poster Design">
-                        <div class="work-overlay">
-                            <h3>Beauty & Makeup Branding</h3>
-                            <p>Poster design and marketing materials</p>
-                        </div>
-                    </div>
-                </div>
+            <!-- Dynamic Work Grid (First 4 items) -->
+            <div id="work-grid" class="work-grid">
+                <!-- Items will be injected here by JS -->
             </div>
         </div>
     </section>
@@ -196,187 +202,9 @@
                 <h2 class="section-title">Portfolio Gallery</h2>
                 <p>Here are our latest projects and creative works:</p>
             </div>
-            <div class="portfolio-grid">
-                <div class="portfolio-item" data-lightbox="portfolio-1">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio images/barber poster portfolio-1.png" alt="Barber Shop Poster">
-                        <div class="portfolio-overlay">
-                            <h3>Barber Shop Poster</h3>
-                            <p>Professional barber shop branding and poster design</p>
-                            <div class="lightbox-trigger">
-                                <i class="fas fa-expand-alt"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-lightbox="portfolio-2">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio images/cover album - game over -  portfolio-2.png" alt="Album Cover">
-                        <div class="portfolio-overlay">
-                            <h3>Album Cover Design</h3>
-                            <p>Music album artwork for "Game Over"</p>
-                            <div class="lightbox-trigger">
-                                <i class="fas fa-expand-alt"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-lightbox="portfolio-3">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio images/HBD 1 - portfolio-3.png" alt="Birthday Design 1">
-                        <div class="portfolio-overlay">
-                            <h3>Birthday Design 1</h3>
-                            <p>Custom birthday celebration graphics</p>
-                            <div class="lightbox-trigger">
-                                <i class="fas fa-expand-alt"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-lightbox="portfolio-4">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio images/HDB 2 - portfolio-4.png" alt="Birthday Design 2">
-                        <div class="portfolio-overlay">
-                            <h3>Birthday Design 2</h3>
-                            <p>Creative birthday celebration layout</p>
-                            <div class="lightbox-trigger">
-                                <i class="fas fa-expand-alt"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-lightbox="portfolio-5">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio images/makeup poster - portfolio-5.png" alt="Makeup Poster">
-                        <div class="portfolio-overlay">
-                            <h3>Makeup Poster</h3>
-                            <p>Beauty and makeup brand poster design</p>
-                            <div class="lightbox-trigger">
-                                <i class="fas fa-expand-alt"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-lightbox="portfolio-6">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio images/marketing poster - portfolio-6.png" alt="Marketing Poster">
-                        <div class="portfolio-overlay">
-                            <h3>Marketing Poster</h3>
-                            <p>Professional marketing campaign poster</p>
-                            <div class="lightbox-trigger">
-                                <i class="fas fa-expand-alt"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-lightbox="portfolio-7">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio images/portfolio-7.png" alt="Portfolio Work 7">
-                        <div class="portfolio-overlay">
-                            <h3>Creative Design 7</h3>
-                            <p>Innovative graphic design project</p>
-                            <div class="lightbox-trigger">
-                                <i class="fas fa-expand-alt"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-lightbox="portfolio-8">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio images/portfolio-8.png" alt="Portfolio Work 8">
-                        <div class="portfolio-overlay">
-                            <h3>Creative Design 8</h3>
-                            <p>Modern design and branding work</p>
-                            <div class="lightbox-trigger">
-                                <i class="fas fa-expand-alt"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-lightbox="portfolio-9">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio images/portfolio-9.png" alt="Portfolio Work 9">
-                        <div class="portfolio-overlay">
-                            <h3>Creative Design 9</h3>
-                            <p>Professional graphic design project</p>
-                            <div class="lightbox-trigger">
-                                <i class="fas fa-expand-alt"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-lightbox="portfolio-10">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio images/portfolio-10.png" alt="Portfolio Work 10">
-                        <div class="portfolio-overlay">
-                            <h3>Creative Design 10</h3>
-                            <p>Brand identity and visual design</p>
-                            <div class="lightbox-trigger">
-                                <i class="fas fa-expand-alt"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-lightbox="portfolio-11">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio images/portfolio-11.png" alt="Portfolio Work 11">
-                        <div class="portfolio-overlay">
-                            <h3>Creative Design 11</h3>
-                            <p>Digital design and branding work</p>
-                            <div class="lightbox-trigger">
-                                <i class="fas fa-expand-alt"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-lightbox="portfolio-12">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio images/portfolio-12.png" alt="Portfolio Work 12">
-                        <div class="portfolio-overlay">
-                            <h3>Creative Design 12</h3>
-                            <p>Modern graphic design project</p>
-                            <div class="lightbox-trigger">
-                                <i class="fas fa-expand-alt"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-lightbox="portfolio-13">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio images/portfolio-13.png" alt="Portfolio Work 13">
-                        <div class="portfolio-overlay">
-                            <h3>Creative Design 13</h3>
-                            <p>Professional branding and design</p>
-                            <div class="lightbox-trigger">
-                                <i class="fas fa-expand-alt"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-lightbox="portfolio-14">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio images/portfolio-14.png" alt="Portfolio Work 14">
-                        <div class="portfolio-overlay">
-                            <h3>Creative Design 14</h3>
-                            <p>Innovative visual design project</p>
-                            <div class="lightbox-trigger">
-                                <i class="fas fa-expand-alt"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-lightbox="portfolio-15">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio images/portfolio-15.jpg" alt="Portfolio Work 15">
-                        <div class="portfolio-overlay">
-                            <h3>Creative Design 15</h3>
-                            <p>Modern design and creative work</p>
-                            <div class="lightbox-trigger">
-                                <i class="fas fa-expand-alt"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <!-- Dynamic Portfolio Grid -->
+            <div id="portfolio-grid" class="portfolio-grid">
+                <!-- Items will be injected here by JS -->
             </div>
             <div class="portfolio-cta">
                 <a href="#contact" class="btn btn-primary">Request a Custom Design</a>
@@ -389,9 +217,10 @@
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title">Web Projects in Action</h2>
-                <p>At VAS World, we don't just design — we build. Below are websites, web apps, and platforms we've developed to turn bold ideas into fully functional digital realities.</p>
+                <p>At VAS World, we don't just design — we build. Below are websites, web apps, and platforms we've
+                    developed to turn bold ideas into fully functional digital realities.</p>
             </div>
-            
+
             <!-- Filter Tags -->
             <div class="project-filters">
                 <button class="filter-btn active" data-filter="all">All Projects</button>
@@ -400,231 +229,12 @@
                 <button class="filter-btn" data-filter="dashboard">Dashboards</button>
                 <button class="filter-btn" data-filter="landing">Landing Pages</button>
             </div>
-            
-            <div class="web-projects-grid">
-                <div class="web-project-item" data-category="ecommerce">
-                    <div class="project-image">
-                        <img src="assets/images/portfolio images/portfolio-7.png" alt="Online Bookstore">
-                        <div class="project-overlay">
-                            <div class="project-info">
-                                <h3>Online Bookstore</h3>
-                                <p class="project-description">A comprehensive e-commerce platform for book lovers with advanced search and recommendation features.</p>
-                                <div class="project-tools">
-                                    <span class="tool-tag">React</span>
-                                    <span class="tool-tag">Django</span>
-                                    <span class="tool-tag">Stripe</span>
-                                </div>
-                                <div class="project-feedback">
-                                    <i class="fas fa-quote-left"></i>
-                                    <p>"The search functionality is incredibly intuitive and fast."</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Online Bookstore</h3>
-                        <div class="project-tools">
-                            <span class="tool-tag">React</span>
-                            <span class="tool-tag">Django</span>
-                            <span class="tool-tag">Stripe</span>
-                        </div>
-                        <div class="project-actions">
-                            <a href="#" class="btn btn-primary" target="_blank">
-                                <i class="fas fa-external-link-alt"></i> View Live
-                            </a>
-                            <a href="#" class="btn btn-outline">
-                                <i class="fas fa-file-alt"></i> Case Study
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="web-project-item" data-category="ui-ux">
-                    <div class="project-image">
-                        <img src="assets/images/portfolio images/portfolio-8.png" alt="Event Registration Platform">
-                        <div class="project-overlay">
-                            <div class="project-info">
-                                <h3>Event Registration Platform</h3>
-                                <p class="project-description">Streamlined event management system with real-time registration and payment processing.</p>
-                                <div class="project-tools">
-                                    <span class="tool-tag">Vue.js</span>
-                                    <span class="tool-tag">Firebase</span>
-                                    <span class="tool-tag">Tailwind</span>
-                                </div>
-                                <div class="project-feedback">
-                                    <i class="fas fa-quote-left"></i>
-                                    <p>"The registration process is so smooth, our attendees love it."</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Event Registration Platform</h3>
-                        <div class="project-tools">
-                            <span class="tool-tag">Vue.js</span>
-                            <span class="tool-tag">Firebase</span>
-                            <span class="tool-tag">Tailwind</span>
-                        </div>
-                        <div class="project-actions">
-                            <a href="#" class="btn btn-primary" target="_blank">
-                                <i class="fas fa-external-link-alt"></i> View Live
-                            </a>
-                            <a href="#" class="btn btn-outline">
-                                <i class="fas fa-file-alt"></i> Case Study
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="web-project-item" data-category="dashboard">
-                    <div class="project-image">
-                        <img src="assets/images/portfolio images/portfolio-9.png" alt="Analytics Dashboard">
-                        <div class="project-overlay">
-                            <div class="project-info">
-                                <h3>Analytics Dashboard</h3>
-                                <p class="project-description">Real-time data visualization dashboard with interactive charts and comprehensive reporting.</p>
-                                <div class="project-tools">
-                                    <span class="tool-tag">React</span>
-                                    <span class="tool-tag">D3.js</span>
-                                    <span class="tool-tag">Node.js</span>
-                                </div>
-                                <div class="project-feedback">
-                                    <i class="fas fa-quote-left"></i>
-                                    <p>"The insights we get from this dashboard are game-changing."</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Analytics Dashboard</h3>
-                        <div class="project-tools">
-                            <span class="tool-tag">React</span>
-                            <span class="tool-tag">D3.js</span>
-                            <span class="tool-tag">Node.js</span>
-                        </div>
-                        <div class="project-actions">
-                            <a href="#" class="btn btn-primary" target="_blank">
-                                <i class="fas fa-external-link-alt"></i> View Live
-                            </a>
-                            <a href="#" class="btn btn-outline">
-                                <i class="fas fa-file-alt"></i> Case Study
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="web-project-item" data-category="landing">
-                    <div class="project-image">
-                        <img src="assets/images/portfolio images/portfolio-10.png" alt="Personal Portfolio Site">
-                        <div class="project-overlay">
-                            <div class="project-info">
-                                <h3>Personal Portfolio Site</h3>
-                                <p class="project-description">Modern, responsive portfolio website with smooth animations and contact integration.</p>
-                                <div class="project-tools">
-                                    <span class="tool-tag">HTML</span>
-                                    <span class="tool-tag">Tailwind</span>
-                                    <span class="tool-tag">Netlify</span>
-                                </div>
-                                <div class="project-feedback">
-                                    <i class="fas fa-quote-left"></i>
-                                    <p>"The animations are so smooth and professional."</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Personal Portfolio Site</h3>
-                        <div class="project-tools">
-                            <span class="tool-tag">HTML</span>
-                            <span class="tool-tag">Tailwind</span>
-                            <span class="tool-tag">Netlify</span>
-                        </div>
-                        <div class="project-actions">
-                            <a href="#" class="btn btn-primary" target="_blank">
-                                <i class="fas fa-external-link-alt"></i> View Live
-                            </a>
-                            <a href="#" class="btn btn-outline">
-                                <i class="fas fa-file-alt"></i> Case Study
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="web-project-item" data-category="ecommerce">
-                    <div class="project-image">
-                        <img src="assets/images/portfolio images/portfolio-11.png" alt="Fashion E-commerce">
-                        <div class="project-overlay">
-                            <div class="project-info">
-                                <h3>Fashion E-commerce</h3>
-                                <p class="project-description">High-end fashion retail platform with virtual try-on and personalized recommendations.</p>
-                                <div class="project-tools">
-                                    <span class="tool-tag">Next.js</span>
-                                    <span class="tool-tag">Stripe</span>
-                                    <span class="tool-tag">AI/ML</span>
-                                </div>
-                                <div class="project-feedback">
-                                    <i class="fas fa-quote-left"></i>
-                                    <p>"The virtual try-on feature increased our sales by 40%."</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Fashion E-commerce</h3>
-                        <div class="project-tools">
-                            <span class="tool-tag">Next.js</span>
-                            <span class="tool-tag">Stripe</span>
-                            <span class="tool-tag">AI/ML</span>
-                        </div>
-                        <div class="project-actions">
-                            <a href="#" class="btn btn-primary" target="_blank">
-                                <i class="fas fa-external-link-alt"></i> View Live
-                            </a>
-                            <a href="#" class="btn btn-outline">
-                                <i class="fas fa-file-alt"></i> Case Study
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="web-project-item" data-category="ui-ux">
-                    <div class="project-image">
-                        <img src="assets/images/portfolio images/portfolio-12.png" alt="Mobile Banking App">
-                        <div class="project-overlay">
-                            <div class="project-info">
-                                <h3>Mobile Banking App</h3>
-                                <p class="project-description">Secure mobile banking application with biometric authentication and real-time transactions.</p>
-                                <div class="project-tools">
-                                    <span class="tool-tag">React Native</span>
-                                    <span class="tool-tag">Node.js</span>
-                                    <span class="tool-tag">MongoDB</span>
-                                </div>
-                                <div class="project-feedback">
-                                    <i class="fas fa-quote-left"></i>
-                                    <p>"The security features give our customers complete peace of mind."</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Mobile Banking App</h3>
-                        <div class="project-tools">
-                            <span class="tool-tag">React Native</span>
-                            <span class="tool-tag">Node.js</span>
-                            <span class="tool-tag">MongoDB</span>
-                        </div>
-                        <div class="project-actions">
-                            <a href="#" class="btn btn-primary" target="_blank">
-                                <i class="fas fa-external-link-alt"></i> View Live
-                            </a>
-                            <a href="#" class="btn btn-outline">
-                                <i class="fas fa-file-alt"></i> Case Study
-                            </a>
-                        </div>
-                    </div>
-                </div>
+
+            <!-- Dynamic Web Projects Grid -->
+            <div id="web-projects-grid" class="web-projects-grid">
+                <!-- Items will be injected here by JS -->
             </div>
-            
+
             <div class="web-projects-cta">
                 <a href="#contact" class="btn btn-primary">Start Your Web Project</a>
             </div>
@@ -638,62 +248,12 @@
                 <h2 class="section-title">What Our Clients Say</h2>
             </div>
             <div class="testimonials-slider">
-                <div class="testimonial-item">
-                    <div class="testimonial-content">
-                        <div class="quote-icon">
-                            <i class="fas fa-quote-left"></i>
-                        </div>
-                        <p class="testimonial-text">
-                            "I was impressed by how fast and polished their delivery was. VAS World gave my brand life."
-                        </p>
-                        <div class="client-info">
-                            <h4 class="client-name">Dela A.</h4>
-                            <p class="client-position">Restaurant Owner</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-item">
-                    <div class="testimonial-content">
-                        <div class="quote-icon">
-                            <i class="fas fa-quote-left"></i>
-                        </div>
-                        <p class="testimonial-text">
-                            "They took my vague ideas and turned them into something beautiful and functional."
-                        </p>
-                        <div class="client-info">
-                            <h4 class="client-name">Fatima T.</h4>
-                            <p class="client-position">Digital Creator</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-item">
-                    <div class="testimonial-content">
-                        <div class="quote-icon">
-                            <i class="fas fa-quote-left"></i>
-                        </div>
-                        <p class="testimonial-text">
-                            "I trust them every time I have a new project."
-                        </p>
-                        <div class="client-info">
-                            <h4 class="client-name">Rodrigue K.</h4>
-                            <p class="client-position">Startup Founder</p>
-                        </div>
-                    </div>
+                <!-- Dynamic Testimonials Track -->
+                <div id="testimonials-track" class="testimonials-track">
+                    <!-- Items will be injected here by JS -->
                 </div>
             </div>
-            <div class="slider-controls">
-                <button class="prev-btn" aria-label="Previous testimonial">
-                    <i class="fas fa-chevron-left"></i>
-                </button>
-                <div class="slider-dots">
-                    <span class="dot active"></span>
-                    <span class="dot"></span>
-                    <span class="dot"></span>
-                </div>
-                <button class="next-btn" aria-label="Next testimonial">
-                    <i class="fas fa-chevron-right"></i>
-                </button>
-            </div>
+
         </div>
     </section>
 
@@ -724,7 +284,8 @@
                             </select>
                         </div>
                         <div class="form-group">
-                            <textarea id="message" name="message" rows="5" required style="resize: none; min-height: 120px; max-height: 120px;"></textarea>
+                            <textarea id="message" name="message" rows="5" required
+                                style="resize: none; min-height: 120px; max-height: 120px;"></textarea>
                             <label for="message">Tell us about your idea</label>
                         </div>
                         <button type="submit" class="btn btn-primary">Send Message</button>
@@ -755,17 +316,18 @@
                     <div class="social-links">
                         <h4>Follow Us</h4>
                         <div class="social-icons">
-                            <a href="https://www.pinterest.com/Vas8Abraham/" target="_blank" aria-label="Pinterest">
+                            <a href="https://www.pinterest.com/Vas8Abraham/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
                                 <i class="fab fa-pinterest"></i>
                             </a>
-                            <a href="https://www.facebook.com/profile.php?id=61565128894368&sk=photos" target="_blank" aria-label="Facebook">
+                            <a href="https://www.facebook.com/profile.php?id=61565128894368&sk=photos" target="_blank" rel="noopener noreferrer"
+                                aria-label="Facebook">
                                 <i class="fab fa-facebook-f"></i>
                             </a>
                         </div>
                     </div>
                     <div class="cta-buttons">
                         <a href="#contact" class="btn btn-secondary">Request a Quote</a>
-                        <a href="#" class="btn btn-outline">Book a Free Call</a>
+                        <a href="#" class="btn btn-outline placeholder-link" aria-disabled="true" onclick="event.preventDefault()">Book a Free Call</a>
                         <a href="https://wa.me/22892732412" class="btn btn-whatsapp">
                             <i class="fab fa-whatsapp"></i> Message on WhatsApp
                         </a>
@@ -777,16 +339,32 @@
 
     <!-- Footer -->
     <footer class="footer">
+        <div class="waves-container">
+            <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+                <defs>
+                    <path id="gentle-wave"
+                        d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+                </defs>
+                <g class="parallax">
+                    <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(255,255,255,0.1)" />
+                    <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(255,255,255,0.05)" />
+                    <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(255,255,255,0.02)" />
+                </g>
+            </svg>
+        </div>
         <div class="container">
             <div class="footer-content">
                 <div class="footer-logo">
-                    <img src="assets/images/logo.png" alt="VAS World Design Logo">
-                    <p>VAS World Design © 2025</p>
-                    <p>Made with ❤️ in Lomé, Togo</p>
+                    <picture>
+                        <source srcset="assets/images/logo.webp" type="image/webp">
+                        <img src="assets/images/logo.png" alt="VAS World Design Logo">
+                    </picture>
+                    <p>VAS World Design &copy; <span id="current-year">2025</span></p>
                 </div>
                 <div class="footer-links">
                     <ul>
-                        <li><a href="#">Home</a></li>
+                        <li><a href="#hero">Home</a></li>
                         <li><a href="#services">Services</a></li>
                         <li><a href="#work">Work</a></li>
                         <li><a href="#portfolio">Portfolio</a></li>
@@ -794,13 +372,15 @@
                     </ul>
                 </div>
                 <div class="footer-social">
-                    <a href="https://www.pinterest.com/Vas8Abraham/" target="_blank" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
-                    <a href="https://www.facebook.com/profile.php?id=61565128894368&sk=photos" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.pinterest.com/Vas8Abraham/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i
+                            class="fab fa-pinterest"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61565128894368&sk=photos" target="_blank" rel="noopener noreferrer"
+                        aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
                 </div>
             </div>
         </div>
         <div class="back-to-top">
-            <a href="#" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+            <a href="#hero" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
         </div>
     </footer>
 
@@ -812,7 +392,7 @@
                 <i class="fas fa-times"></i>
             </button>
             <div class="lightbox-image-container">
-                <img id="lightbox-image" src="" alt="">
+                <img id="lightbox-image" src="" alt="Enlarged project image">
             </div>
             <div class="lightbox-info">
                 <h3 id="lightbox-title"></h3>
@@ -827,7 +407,15 @@
         </div>
     </div>
 
-    <!-- Custom JS -->
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JS (Data first, then logic) -->
+    <script src="assets/js/data.js"></script>
     <script src="assets/js/main.js"></script>
+    <script>
+        // AOS initialized in main.js
+    </script>
 </body>
+
 </html>

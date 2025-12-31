@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataVision | Analytics Dashboard</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="../../projects/common.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-chart-line"></i> DataVision
+            </div>
+            <nav class="side-nav">
+                <a href="#" class="placeholder-link active" aria-disabled="true" onclick="event.preventDefault()"><i class="fas fa-home"></i> Overview</a>
+                <a href="#" class="placeholder-link" aria-disabled="true" onclick="event.preventDefault()"><i class="fas fa-users"></i> Customers</a>
+                <a href="#" class="placeholder-link" aria-disabled="true" onclick="event.preventDefault()"><i class="fas fa-shopping-cart"></i> Orders</a>
+                <a href="#" class="placeholder-link" aria-disabled="true" onclick="event.preventDefault()"><i class="fas fa-box"></i> Products</a>
+                <a href="#" class="placeholder-link" aria-disabled="true" onclick="event.preventDefault()"><i class="fas fa-cog"></i> Settings</a>
+            </nav>
+            <div class="user-profile">
+                <img src="https://ui-avatars.com/api/?name=Admin+User&background=random" alt="User">
+                <div class="user-info">
+                    <h4>Admin User</h4>
+                    <p>admin@datavision.com</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <h2 class="page-title">Dashboard Overview</h2>
+                <div class="actions">
+                    <button class="icon-btn"><i class="fas fa-search"></i></button>
+                    <button class="icon-btn"><i class="fas fa-bell"></i><span class="dot"></span></button>
+                    <button class="btn btn-primary"><i class="fas fa-plus"></i> Add Report</button>
+                </div>
+            </header>
+
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="icon-wrapper blue">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Total Views</h3>
+                        <h1>245,302</h1>
+                        <span class="trend up"><i class="fas fa-arrow-up"></i> 12.5%</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="icon-wrapper green">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Revenue</h3>
+                        <h1>$42,890</h1>
+                        <span class="trend up"><i class="fas fa-arrow-up"></i> 8.2%</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="icon-wrapper purple">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Sales</h3>
+                        <h1>3,450</h1>
+                        <span class="trend down"><i class="fas fa-arrow-down"></i> 1.2%</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="icon-wrapper orange">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>New Users</h3>
+                        <h1>1,205</h1>
+                        <span class="trend up"><i class="fas fa-arrow-up"></i> 5.7%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Area (Simulated) -->
+            <div class="charts-row">
+                <div class="chart-card big">
+                    <div class="card-header">
+                        <h3>Revenue Overview</h3>
+                        <select>
+                            <option>This Week</option>
+                            <option>This Month</option>
+                        </select>
+                    </div>
+                    <div class="chart-box">
+                        <!-- Simulated Bar Chart with CSS -->
+                        <div class="bar-chart">
+                            <div class="bar" style="height: 60%;" data-label="Mon"></div>
+                            <div class="bar" style="height: 80%;" data-label="Tue"></div>
+                            <div class="bar" style="height: 45%;" data-label="Wed"></div>
+                            <div class="bar" style="height: 90%;" data-label="Thu"></div>
+                            <div class="bar" style="height: 70%;" data-label="Fri"></div>
+                            <div class="bar" style="height: 55%;" data-label="Sat"></div>
+                            <div class="bar" style="height: 75%;" data-label="Sun"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="chart-card small">
+                    <div class="card-header">
+                        <h3>Traffic Source</h3>
+                    </div>
+                    <div class="chart-box donut-container">
+                        <!-- Simulated Pie Chart -->
+                        <div class="donut-chart">
+                            <div class="center-text">
+                                85%<br><span>Organic</span>
+                            </div>
+                        </div>
+                        <div class="legend">
+                            <div class="item"><span class="dot blue"></span> Direct</div>
+                            <div class="item"><span class="dot green"></span> Social</div>
+                            <div class="item"><span class="dot purple"></span> Referral</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Orders -->
+            <div class="table-card">
+                <div class="card-header">
+                    <h3>Recent Transactions</h3>
+                    <a href="#" class="view-all placeholder-link" aria-disabled="true" onclick="event.preventDefault()">View All</a>
+                </div>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Customer</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#2941</td>
+                            <td>
+                                <div class="user-cell"><img src="https://ui-avatars.com/api/?name=John+Doe" alt="John Doe"> John Doe</div>
+                            </td>
+                            <td>Oct 24, 2025</td>
+                            <td>$120.50</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>#2942</td>
+                            <td>
+                                <div class="user-cell"><img src="https://ui-avatars.com/api/?name=Alice+Smith" alt="Alice Smith"> Alice Smith</div>
+                            </td>
+                            <td>Oct 24, 2025</td>
+                            <td>$450.00</td>
+                            <td><span class="status pending">Pending</span></td>
+                        </tr>
+                        <tr>
+                            <td>#2943</td>
+                            <td>
+                                <div class="user-cell"><img src="https://ui-avatars.com/api/?name=Bob+Wilson" alt="Bob Wilson"> Bob Wilson</div>
+                            </td>
+                            <td>Oct 23, 2025</td>
+                            <td>$79.99</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Back to VAS World -->
+    <a href="../../index.html" class="back-to-portal">
+        <i class="fas fa-arrow-left"></i> Back to VAS World
+    </a>
+
+</body>
+
+</html>

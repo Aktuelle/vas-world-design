@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter & Ink | Online Bookstore</title>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="../../projects/common.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">Chapter & Ink</div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for books, authors...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="nav-icons">
+                <a href="#" class="placeholder-link" aria-disabled="true" onclick="event.preventDefault()"><i class="fas fa-heart"></i></a>
+                <a href="#" class="placeholder-link" aria-disabled="true" onclick="event.preventDefault()"><i class="fas fa-shopping-bag"></i><span class="badge">2</span></a>
+                <a href="#" class="placeholder-link" aria-disabled="true" onclick="event.preventDefault()"><i class="fas fa-user"></i></a>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">Fiction</a></li>
+                <li><a href="#">Non-Fiction</a></li>
+                <li><a href="#">Children's</a></li>
+                <li><a href="#">Best Sellers</a></li>
+                <li><a href="#">New Arrivals</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="tag">Editor's Choice</span>
+                <h1>The Art of Thinking Clearly</h1>
+                <p>Discover the secrets to better decision making in this groundbreaking bestseller.</p>
+                <a href="#" class="btn btn-primary">Read Sample</a>
+                <a href="#" class="btn btn-outline">Add to Cart - $19.99</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Book Cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container features-grid">
+            <div class="feature-item">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>Free Shipping</h3>
+                <p>On orders over $50</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Secure Payment</h3>
+                <p>100% protected transactions</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-undo"></i>
+                <h3>Easy Returns</h3>
+                <p>30 days money back guarantee</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="products">
+        <div class="container">
+            <h2 class="section-title">Trending This Week</h2>
+            <div class="product-grid">
+                <!-- Book 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Book">
+                        <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Fiction</span>
+                        <h3>The Midnight Library</h3>
+                        <p class="author">Matt Haig</p>
+                        <p class="price">$14.99</p>
+                    </div>
+                </div>
+                <!-- Book 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Book">
+                        <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Self-Help</span>
+                        <h3>Atomic Habits</h3>
+                        <p class="author">James Clear</p>
+                        <p class="price">$16.99</p>
+                    </div>
+                </div>
+                <!-- Book 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1541963463532-d68292c34b19?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Book">
+                        <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Adventure</span>
+                        <h3>Into the Wild</h3>
+                        <p class="author">Jon Krakauer</p>
+                        <p class="price">$12.50</p>
+                    </div>
+                </div>
+                <!-- Book 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Book">
+                        <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Design</span>
+                        <h3>Creative Code</h3>
+                        <p class="author">John Maeda</p>
+                        <p class="price">$24.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to VAS World -->
+    <a href="../../index.html" class="back-to-portal">
+        <i class="fas fa-arrow-left"></i> Back to VAS World
+    </a>
+
+</body>
+
+</html>

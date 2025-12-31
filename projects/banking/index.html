@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoBank | Mobile Experience</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="../../projects/common.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="desktop-wrapper">
+        <div class="phone-mockup">
+            <div class="notch"></div>
+
+            <!-- App Content -->
+            <div class="app-container">
+
+                <header class="app-header">
+                    <div class="user-greeting">
+                        <img src="https://ui-avatars.com/api/?name=Alex+M&background=0052FF&color=fff" alt="User">
+                        <div>
+                            <span>Good morning,</span>
+                            <h4>Alex</h4>
+                        </div>
+                    </div>
+                    <button class="notif-btn"><i class="far fa-bell"></i><span class="dot"></span></button>
+                </header>
+
+                <div class="card-section">
+                    <div class="credit-card">
+                        <div class="card-top">
+                            <span>NeoBank Titanium</span>
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                        <div class="card-balance">
+                            <span>Total Balance</span>
+                            <h2>$12,450.00</h2>
+                        </div>
+                        <div class="card-bottom">
+                            <span>**** 4582</span>
+                            <span>12/28</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="actions-grid">
+                    <button class="action-btn">
+                        <div class="icon-box"><i class="fas fa-paper-plane"></i></div>
+                        <span>Send</span>
+                    </button>
+                    <button class="action-btn">
+                        <div class="icon-box"><i class="fas fa-plus"></i></div>
+                        <span>Top Up</span>
+                    </button>
+                    <button class="action-btn">
+                        <div class="icon-box"><i class="fas fa-file-invoice"></i></div>
+                        <span>Bill</span>
+                    </button>
+                    <button class="action-btn">
+                        <div class="icon-box"><i class="fas fa-ellipsis-h"></i></div>
+                        <span>More</span>
+                    </button>
+                </div>
+
+                <div class="transactions">
+                    <div class="section-header">
+                        <h3>Recent Activity</h3>
+                        <a href="#" class="placeholder-link" aria-disabled="true" onclick="event.preventDefault()">See All</a>
+                    </div>
+                    <div class="transaction-list">
+                        <div class="transaction-item">
+                            <div class="t-icon netflix">N</div>
+                            <div class="t-info">
+                                <h4>Netflix Subscription</h4>
+                                <span>Entertainment</span>
+                            </div>
+                            <div class="t-amount negative">-$15.99</div>
+                        </div>
+                        <div class="transaction-item">
+                            <div class="t-icon spotify">S</div>
+                            <div class="t-info">
+                                <h4>Spotify Premium</h4>
+                                <span>Music</span>
+                            </div>
+                            <div class="t-amount negative">-$9.99</div>
+                        </div>
+                        <div class="transaction-item">
+                            <div class="t-icon salary"><i class="fas fa-briefcase"></i></div>
+                            <div class="t-info">
+                                <h4>Salary Deposit</h4>
+                                <span>Income</span>
+                            </div>
+                            <div class="t-amount positive">+$4,250.00</div>
+                        </div>
+                        <div class="transaction-item">
+                            <div class="t-icon uber">U</div>
+                            <div class="t-info">
+                                <h4>Uber Ride</h4>
+                                <span>Transport</span>
+                            </div>
+                            <div class="t-amount negative">-$24.50</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Tab Bar -->
+                <nav class="tab-bar">
+                    <a href="#" class="placeholder-link active" aria-disabled="true" onclick="event.preventDefault()"><i class="fas fa-home"></i></a>
+                    <a href="#" class="placeholder-link" aria-disabled="true" onclick="event.preventDefault()"><i class="fas fa-chart-pie"></i></a>
+                    <a href="#" class="placeholder-link" aria-disabled="true" onclick="event.preventDefault()">
+                        <div class="scan-btn"><i class="fas fa-qrcode"></i></div>
+                    </a>
+                    <a href="#" class="placeholder-link" aria-disabled="true" onclick="event.preventDefault()"><i class="fas fa-wallet"></i></a>
+                    <a href="#" class="placeholder-link" aria-disabled="true" onclick="event.preventDefault()"><i class="fas fa-user"></i></a>
+                </nav>
+
+            </div>
+        </div>
+
+        <div class="desktop-info">
+            <h1>Banking Reimagined.</h1>
+            <p>Experience the future of finance right on your device. Secure, fast, and beautifully designed.</p>
+            <div class="download-badges">
+                <button><i class="fab fa-apple"></i> App Store</button>
+                <button><i class="fab fa-google-play"></i> Play Store</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to VAS World -->
+    <a href="../../index.html" class="back-to-portal">
+        <i class="fas fa-arrow-left"></i> Back to VAS World
+    </a>
+
+</body>
+
+</html>

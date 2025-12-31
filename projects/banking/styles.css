@@ -1,0 +1,405 @@
+/* NeoBank Theme */
+
+:root {
+    --bg: #eef2f5;
+    --primary: #0052FF;
+    --dark: #0A0F24;
+    --radius: 30px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--bg);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+    /* Hide scrollbar for desktop presentation */
+}
+
+/* Desktop Wrapper to show Phone */
+.desktop-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 5rem;
+    max-width: 1200px;
+    padding: 2rem;
+}
+
+.desktop-info {
+    max-width: 400px;
+}
+
+.desktop-info h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: var(--dark);
+    line-height: 1.2;
+}
+
+.desktop-info p {
+    color: #666;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.download-badges {
+    display: flex;
+    gap: 1rem;
+}
+
+.download-badges button {
+    background: var(--dark);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Phone Mockup */
+.phone-mockup {
+    width: 375px;
+    height: 812px;
+    background: white;
+    border-radius: 40px;
+    box-shadow: 0 50px 100px -20px rgba(0, 0, 0, 0.2), 0 0 0 10px white;
+    /* Fake phone border */
+    position: relative;
+    overflow: hidden;
+    zoom: 0.9;
+}
+
+.notch {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 30px;
+    background: white;
+    /* Simulate notch area */
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    z-index: 10;
+}
+
+/* App Styles */
+.app-container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 40px 24px 24px;
+    background: #FAFBFC;
+}
+
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.user-greeting {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.user-greeting img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.user-greeting span {
+    font-size: 0.8rem;
+    color: #888;
+}
+
+.user-greeting h4 {
+    color: var(--dark);
+}
+
+.notif-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #eee;
+    background: white;
+    cursor: pointer;
+    position: relative;
+    color: var(--dark);
+}
+
+.notif-btn .dot {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    width: 8px;
+    height: 8px;
+    background: #FF4B4B;
+    border-radius: 50%;
+    border: 1px solid white;
+}
+
+/* Credit Card */
+.card-section {
+    perspective: 1000px;
+    margin-bottom: 2rem;
+}
+
+.credit-card {
+    background: linear-gradient(135deg, #0052FF, #4B8BFF);
+    color: white;
+    padding: 24px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px -10px rgba(0, 82, 255, 0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+.credit-card::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 200px;
+    height: 200px;
+    background: white;
+    opacity: 0.1;
+    border-radius: 50%;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.card-balance span {
+    font-size: 0.8rem;
+    opacity: 0.9;
+}
+
+.card-balance h2 {
+    font-size: 2rem;
+    margin-top: 5px;
+}
+
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+    font-family: monospace;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+}
+
+/* Actions */
+.actions-grid {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.action-btn {
+    border: none;
+    background: none;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    background: white;
+    border-radius: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    color: var(--primary);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s;
+}
+
+.action-btn:hover .icon-box {
+    transform: translateY(-5px);
+}
+
+.action-btn span {
+    font-size: 0.8rem;
+    color: #666;
+    font-weight: 500;
+}
+
+/* Transactions */
+.transactions {
+    flex: 1;
+    overflow-y: auto;
+    /* Scrollable list */
+    padding-bottom: 80px;
+    /* Space for tab bar */
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.section-header h3 {
+    font-size: 1.1rem;
+    color: var(--dark);
+}
+
+.section-header a {
+    font-size: 0.8rem;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.transaction-item {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 16px;
+    border-radius: 16px;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+}
+
+.t-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    color: white;
+    margin-right: 1rem;
+    font-size: 1.2rem;
+}
+
+.netflix {
+    background: #E50914;
+}
+
+.spotify {
+    background: #1DB954;
+}
+
+.salary {
+    background: #00D1FF;
+}
+
+.uber {
+    background: black;
+}
+
+.t-info {
+    flex: 1;
+}
+
+.t-info h4 {
+    font-size: 0.95rem;
+    margin-bottom: 2px;
+}
+
+.t-info span {
+    font-size: 0.8rem;
+    color: #999;
+}
+
+.t-amount {
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.negative {
+    color: var(--dark);
+}
+
+.positive {
+    color: #00C853;
+}
+
+/* Tab Bar */
+.tab-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.tab-bar a {
+    color: #CCC;
+    font-size: 1.4rem;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tab-bar a.active {
+    color: var(--primary);
+}
+
+.scan-btn {
+    width: 55px;
+    height: 55px;
+    background: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 1.5rem;
+    transform: translateY(-25px);
+    box-shadow: 0 10px 20px rgba(0, 82, 255, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .desktop-wrapper {
+        flex-direction: column-reverse;
+        padding: 1rem;
+    }
+
+    .desktop-info {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    .download-badges {
+        justify-content: center;
+    }
+}
